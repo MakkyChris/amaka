@@ -53,7 +53,7 @@ currency = "NGN"
 planfield = "button[name='plan']"
 plan = "Makky Chris"
 couponcodefield = "button[name='coupon']"
-coupon = ""
+coupon = "jbkjk"
 
 
 
